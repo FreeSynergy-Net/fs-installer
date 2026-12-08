@@ -1,0 +1,46 @@
+# What the enabled sources offer, read only: a fill of the shower template. Install is not here yet: package.install belongs to the
+# module packages and takes a package name, the row of the catalog is another record. Data only. 08.12.2026, AI help (Claude Sonnet 5.5).
+schema = 4
+kind = "fill"
+uses = "shower@>=1.0, <2.0"
+id = "installer-catalog"
+extends = "net.freesynergy.Installer"
+
+[param]
+title = "installer-catalog-title"
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogEntry"
+many-block = "table"
+one-block = "detail-page"
+one-scope = "{selected-list}"
+
+[[op]]
+op = "set"
+kind = "block"
+elem = "block:objects/empty"
+field = "title-key"
+value = "installer-catalog-empty-title"
+
+[[message]]
+elem = "message:installer-catalog-title/de"
+key = "installer-catalog-title"
+lang = "de"
+text = "Installer: Angebot"
+
+[[message]]
+elem = "message:installer-catalog-title/en"
+key = "installer-catalog-title"
+lang = "en"
+text = "Installer: offered"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/de"
+key = "installer-catalog-empty-title"
+lang = "de"
+text = "Noch kein Angebot: eine Quelle neu lesen"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/en"
+key = "installer-catalog-empty-title"
+lang = "en"
+text = "Nothing offered yet: read a source again"
