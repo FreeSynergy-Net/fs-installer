@@ -186,3 +186,15 @@ elem = "message:installer-installed-empty-text/en"
 key = "installer-installed-empty-text"
 lang = "en"
 text = "What this installer sets up is listed here."
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Programm"
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Program"
