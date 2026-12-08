@@ -44,3 +44,15 @@ elem = "message:installer-catalog-empty-title/en"
 key = "installer-catalog-empty-title"
 lang = "en"
 text = "Nothing offered yet: read a source again"
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Programm"
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Program"
