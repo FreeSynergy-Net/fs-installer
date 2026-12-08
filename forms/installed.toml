@@ -1,0 +1,188 @@
+# What this installer put on the computer: update and remove (asks first).
+# The shape of the manager template written out (a fill cannot give a source another scope, nor leave a command out). Data only. 08.12.2026, AI help (Claude Sonnet 5.5).
+schema = 4
+kind = "frontend"
+id = "installer-installed"
+extends = "net.freesynergy.Installer"
+exec = "fs-forms-run"
+title = "installer-installed-title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "packages@>=0.1.0, <0.2.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "packages@>=0.1.0, <0.2.0"
+type = "Package"
+scope = "all"
+
+[[source]]
+elem = "source:2"
+n = 2
+contract = "packages@>=0.1.0, <0.2.0"
+type = "Package"
+scope = "{selected-list}"
+
+[[menu]]
+elem = "menu:program"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:edit"
+kind = "menu"
+label = "manager-menu-edit"
+
+[[menu.entries]]
+elem = "menu:edit.update"
+kind = "command"
+source = 1
+command = "package.update"
+on = "selected"
+
+[[menu.entries]]
+elem = "menu:edit.delete"
+kind = "command"
+source = 1
+command = "package.uninstall"
+on = "selected"
+
+[[menu]]
+elem = "menu:view"
+kind = "menu"
+label = "manager-menu-view"
+
+[[menu.entries]]
+elem = "menu:view.records"
+kind = "view"
+label = "manager-view-records"
+view = "records"
+
+[[menu]]
+elem = "menu:help"
+kind = "standard-help"
+
+[[page]]
+elem = "page:records"
+page = "records"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:records/split"
+at = "main"
+frame = "split"
+set = { axis = "row", sizes = "40 60" }
+
+[[page.place.place]]
+elem = "block:records/list"
+at = "pane"
+block = "grid"
+source = 1
+
+[[page.place.place]]
+elem = "block:records/detail"
+at = "pane"
+block = "detail-page"
+source = 2
+
+[[page.place]]
+elem = "block:records/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-installed-empty-title"
+text = "installer-installed-empty-text"
+
+[[action]]
+elem = "action:update"
+at = "block:records/detail"
+trigger = "menu"
+source = 2
+command = "package.update"
+
+[[action]]
+elem = "action:delete"
+at = "block:records/detail"
+trigger = "menu"
+source = 2
+command = "package.uninstall"
+confirm = "confirm"
+
+[[view]]
+elem = "view:records"
+view = "records"
+
+[[message]]
+elem = "message:manager-menu-edit/de"
+key = "manager-menu-edit"
+lang = "de"
+text = "Bearbeiten"
+
+[[message]]
+elem = "message:manager-menu-edit/en"
+key = "manager-menu-edit"
+lang = "en"
+text = "Edit"
+
+[[message]]
+elem = "message:manager-menu-view/de"
+key = "manager-menu-view"
+lang = "de"
+text = "Ansicht"
+
+[[message]]
+elem = "message:manager-menu-view/en"
+key = "manager-menu-view"
+lang = "en"
+text = "View"
+
+[[message]]
+elem = "message:manager-view-records/de"
+key = "manager-view-records"
+lang = "de"
+text = "Liste"
+
+[[message]]
+elem = "message:manager-view-records/en"
+key = "manager-view-records"
+lang = "en"
+text = "List"
+
+
+[[message]]
+elem = "message:installer-installed-title/de"
+key = "installer-installed-title"
+lang = "de"
+text = "Installer: installiert"
+
+[[message]]
+elem = "message:installer-installed-title/en"
+key = "installer-installed-title"
+lang = "en"
+text = "Installer: installed"
+
+[[message]]
+elem = "message:installer-installed-empty-title/de"
+key = "installer-installed-empty-title"
+lang = "de"
+text = "Noch nichts installiert"
+
+[[message]]
+elem = "message:installer-installed-empty-title/en"
+key = "installer-installed-empty-title"
+lang = "en"
+text = "Nothing installed yet"
+
+[[message]]
+elem = "message:installer-installed-empty-text/de"
+key = "installer-installed-empty-text"
+lang = "de"
+text = "Was dieser Installer einrichtet, steht hier."
+
+[[message]]
+elem = "message:installer-installed-empty-text/en"
+key = "installer-installed-empty-text"
+lang = "en"
+text = "What this installer sets up is listed here."

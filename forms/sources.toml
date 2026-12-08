@@ -1,0 +1,203 @@
+# The catalog sources: add, read again, remove (asks first). The list is the scope "source" of the rows of the module catalog.
+# The shape of the manager template written out (a fill cannot give a source another scope, nor leave a command out). Data only. 08.12.2026, AI help (Claude Sonnet 5.5).
+schema = 4
+kind = "frontend"
+id = "installer-sources"
+extends = "net.freesynergy.Installer"
+exec = "fs-forms-run"
+title = "installer-sources-title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "catalog@>=0.1.0, <0.2.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSource"
+scope = "source"
+
+[[source]]
+elem = "source:2"
+n = 2
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSource"
+scope = "{selected-list}"
+
+[[menu]]
+elem = "menu:program"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:edit"
+kind = "menu"
+label = "manager-menu-edit"
+
+[[menu.entries]]
+elem = "menu:edit.create"
+kind = "command"
+source = 1
+command = "source.add"
+
+[[menu.entries]]
+elem = "menu:edit.update"
+kind = "command"
+source = 1
+command = "source.refresh"
+on = "selected"
+
+[[menu.entries]]
+elem = "menu:edit.delete"
+kind = "command"
+source = 1
+command = "source.remove"
+on = "selected"
+
+[[menu]]
+elem = "menu:view"
+kind = "menu"
+label = "manager-menu-view"
+
+[[menu.entries]]
+elem = "menu:view.records"
+kind = "view"
+label = "manager-view-records"
+view = "records"
+
+[[menu]]
+elem = "menu:help"
+kind = "standard-help"
+
+[[page]]
+elem = "page:records"
+page = "records"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:records/split"
+at = "main"
+frame = "split"
+set = { axis = "row", sizes = "40 60" }
+
+[[page.place.place]]
+elem = "block:records/list"
+at = "pane"
+block = "grid"
+source = 1
+
+[[page.place.place]]
+elem = "block:records/detail"
+at = "pane"
+block = "detail-page"
+source = 2
+
+[[page.place]]
+elem = "block:records/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-sources-empty-title"
+text = "installer-sources-empty-text"
+
+[[action]]
+elem = "action:create"
+at = "block:records/empty"
+trigger = "activate"
+source = 1
+command = "source.add"
+
+# Reading a source again asks first: without a question the host has no dialog for a command that takes only the chosen record.
+[[action]]
+elem = "action:update"
+at = "block:records/detail"
+trigger = "menu"
+source = 2
+command = "source.refresh"
+confirm = "confirm"
+
+[[action]]
+elem = "action:delete"
+at = "block:records/detail"
+trigger = "menu"
+source = 2
+command = "source.remove"
+confirm = "confirm"
+
+[[view]]
+elem = "view:records"
+view = "records"
+
+[[message]]
+elem = "message:manager-menu-edit/de"
+key = "manager-menu-edit"
+lang = "de"
+text = "Bearbeiten"
+
+[[message]]
+elem = "message:manager-menu-edit/en"
+key = "manager-menu-edit"
+lang = "en"
+text = "Edit"
+
+[[message]]
+elem = "message:manager-menu-view/de"
+key = "manager-menu-view"
+lang = "de"
+text = "Ansicht"
+
+[[message]]
+elem = "message:manager-menu-view/en"
+key = "manager-menu-view"
+lang = "en"
+text = "View"
+
+[[message]]
+elem = "message:manager-view-records/de"
+key = "manager-view-records"
+lang = "de"
+text = "Liste"
+
+[[message]]
+elem = "message:manager-view-records/en"
+key = "manager-view-records"
+lang = "en"
+text = "List"
+
+
+[[message]]
+elem = "message:installer-sources-title/de"
+key = "installer-sources-title"
+lang = "de"
+text = "Installer: Quellen"
+
+[[message]]
+elem = "message:installer-sources-title/en"
+key = "installer-sources-title"
+lang = "en"
+text = "Installer: sources"
+
+[[message]]
+elem = "message:installer-sources-empty-title/de"
+key = "installer-sources-empty-title"
+lang = "de"
+text = "Keine Quelle"
+
+[[message]]
+elem = "message:installer-sources-empty-title/en"
+key = "installer-sources-empty-title"
+lang = "en"
+text = "No source"
+
+[[message]]
+elem = "message:installer-sources-empty-text/de"
+key = "installer-sources-empty-text"
+lang = "de"
+text = "Eine Quelle hinzufügen."
+
+[[message]]
+elem = "message:installer-sources-empty-text/en"
+key = "installer-sources-empty-text"
+lang = "en"
+text = "Add a source."
