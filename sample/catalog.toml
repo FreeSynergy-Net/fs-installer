@@ -1,0 +1,32 @@
+# Shipped sample data of fs-installer: a FIXED local catalog of 4 offers for pictures and development. Never invented at run time, never written out, no network, never installable (the names are examples, not signed offers).
+# Shape (IMPORT form, TOML): one `[[offer]]` per offer; texts carry en and de together (one text object per value). Licence: the licence of this repo (MIT or Apache-2.0).
+schema = 1
+id = "installer.sample"
+
+[[offer]]
+id = "sample-maps"
+name = { en = "Maps", de = "Karten" }
+summary = { en = "Show places on a map.", de = "Orte auf einer Karte zeigen." }
+version = "0.1.0"
+source = "sample"
+
+[[offer]]
+id = "sample-groups"
+name = { en = "Groups", de = "Gruppen" }
+summary = { en = "Keep groups of people.", de = "Gruppen von Personen führen." }
+version = "0.2.0"
+source = "sample"
+
+[[offer]]
+id = "sample-people"
+name = { en = "People", de = "Personen" }
+summary = { en = "Keep the profiles of people.", de = "Die Profile von Personen führen." }
+version = "0.0.16"
+source = "sample"
+
+[[offer]]
+id = "sample-settings"
+name = { en = "Settings", de = "Einstellungen" }
+summary = { en = "See and change settings.", de = "Einstellungen sehen und ändern." }
+version = "0.0.2"
+source = "sample"
