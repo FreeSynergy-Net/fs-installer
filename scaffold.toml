@@ -9,7 +9,7 @@ capability = "installer"
 categories = ["System", "PackageManager"]
 icon = "system-software-install"
 # The legacy program fs-packages stays usable until this package replaces it; packaging turns this into rpm Obsoletes/Provides and the MSI UpgradeCode of the old package.
-replaces = "fs-packages < 0.0.23"
+replaces = [{ id = "fs-packages", below = "0.0.23", kind = "app" }]
 summary = { en = "Install, update and remove programs", de = "Programme installieren, aktualisieren und entfernen" }
 description = { en = "Programs from signed catalog sources: see what is offered, what this installer put on the computer, and which sources it reads.", de = "Programme aus signierten Katalogquellen: sehen, was angeboten wird, was dieser Installer auf dem Rechner eingerichtet hat und welche Quellen er liest." }
 "fs:link" = "*=linked,process"

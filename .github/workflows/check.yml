@@ -15,4 +15,4 @@ jobs:
   check:
     uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@75d96558f59120bd64f752a2d91952bf788032cd
     with:
-      blueprint: warn
+      blueprint: block
