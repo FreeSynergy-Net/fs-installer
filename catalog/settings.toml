@@ -1,3 +1,16 @@
 # created by fs-blueprint 0.0.18; from now on this file belongs to the program and is never overwritten
+# The settings of the installer itself (owner `program.installer`): the window of the program serves only these (the starter admits `program.<name>.*` for the window of that program; fs-settings shows all).
+# The words are text objects in texts/ (`setting-label-<key>`, `setting-about-<key>`, `setting-group-<group>`; en and de).
 version = "0.1"
-setting = []
+
+[[setting]]
+owner = "program.installer"
+key = "program.installer.refresh-on-open"
+schema = { type = "boolean", default = true }
+group = "offers"
+
+[[setting]]
+owner = "program.installer"
+key = "program.installer.show-development"
+schema = { type = "boolean", default = false }
+group = "offers"

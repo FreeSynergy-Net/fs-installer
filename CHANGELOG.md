@@ -3,6 +3,7 @@
 Version = tag.
 
 ## Unreleased
+- The program has settings of its own (`catalog/settings.toml`, owner `program.installer`: read the sources again on open, show development versions; words in texts/ en and de), so its settings page has something to show. The default source list (our dnf channel, the GitHub releases) is a card for the module catalog: today only its compiled reference source is listed. Written with AI help, Claude Sonnet 5.5.
 
 ## 0.0.1
 
