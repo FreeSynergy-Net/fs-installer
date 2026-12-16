@@ -13,3 +13,4 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 16.12. dependency L-1: fs-module-catalog offer-package-ref 2951860c (Reference field `package`) must land on main (and be tagged) before the installer lists offers: C5
 - [ ] 16.12. Windows run needs WIN-HOST (C3: host finds and starts a module service on Windows) and module MSIs (C4); the package itself builds
 - [ ] 16.12. start proof with real data: the window opens with the shared words resolved, but shows host-notice-source-unknown contract=catalog until fs-module-catalog and fs-module-packages services are installed next to fs-starter (not in /usr/libexec/freesynergy/modules today)
+- [ ] 16.12. put `replaces = fs-packages < 0.0.23` back after a start proof with real offers (modules catalog + packages installed and the panes show offers)
