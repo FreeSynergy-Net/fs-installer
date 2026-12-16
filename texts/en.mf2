@@ -1,0 +1,9 @@
+# Words of the installer program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+installer-catalog-title = Installer: offered
+installer-catalog-empty-title = Nothing offered yet: read a source again
+installer-installed-title = Installer: installed
+installer-installed-empty-title = Nothing installed yet
+installer-installed-empty-text = What this installer sets up is listed here.
+installer-sources-title = Installer: sources
+installer-sources-empty-title = No source
+installer-sources-empty-text = Add a source.

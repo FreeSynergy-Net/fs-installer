@@ -5,7 +5,7 @@ schema = 2
 name = "installer"
 version = "0.0.1"
 skeleton = "0.1.0"
-capability = "installer"
+capability = "store"
 categories = ["System", "PackageManager"]
 icon = "system-software-install"
 # The legacy program fs-packages stays usable until this package replaces it; packaging turns this into rpm Obsoletes/Provides and the MSI UpgradeCode of the old package.
@@ -17,7 +17,10 @@ description = { en = "Programs from signed catalog sources: see what is offered,
 [contract]
 version = "0.1"
 id = "0xa7c1f3d9b25e8046"
-provides = [{ contract = "installer.programs", version = "0.1" }]
+provides = []
+
+[ci]
+release = "38cdfc317337da20c413e876b20f4d9d9915e317"
 
 # person says who "me" is (every write of the other two is for a person only).
 [[module]]
@@ -29,13 +32,13 @@ version = "0.4.0"
 [[module]]
 name = "catalog"
 kind = "standard"
-version = "0.1.0"
+version = "0.7.0"
 
 # packages: what is installed here, and the install jobs. It reads the offers of catalog.
 [[module]]
 name = "packages"
 kind = "standard"
-version = "0.1.0"
+version = "0.1.2"
 
 [[type]]
 name = "CatalogEntry"

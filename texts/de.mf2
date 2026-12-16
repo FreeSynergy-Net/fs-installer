@@ -1,0 +1,9 @@
+# Worte des Installer-Programms (Unicode MessageFormat 2), ein Eintrag je Schluessel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+installer-catalog-title = Installer: Angebot
+installer-catalog-empty-title = Noch kein Angebot: eine Quelle neu lesen
+installer-installed-title = Installer: installiert
+installer-installed-empty-title = Noch nichts installiert
+installer-installed-empty-text = Was dieser Installer einrichtet, steht hier.
+installer-sources-title = Installer: Quellen
+installer-sources-empty-title = Keine Quelle
+installer-sources-empty-text = Eine Quelle hinzufügen.
