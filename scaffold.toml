@@ -8,7 +8,8 @@ skeleton = "0.1.0"
 capability = "store"
 categories = ["System", "PackageManager"]
 icon = "system-software-install"
-# The legacy program fs-packages stays as it is: this package does not replace it yet (no `replaces`, so no rpm Obsoletes and no MSI Upgrade row); see CHECKLIST.md.
+# The legacy program fs-packages is replaced by this package: packaging turns `replaces` into the rpm Obsoletes/Provides and the MSI Upgrade row (the UpgradeCode of the old package).
+replaces = [{ id = "fs-packages", below = "0.1.0", kind = "app" }]
 summary = { en = "Install, update and remove programs", de = "Programme installieren, aktualisieren und entfernen" }
 description = { en = "Programs from signed catalog sources: see what is offered, what this installer put on the computer, and which sources it reads.", de = "Programme aus signierten Katalogquellen: sehen, was angeboten wird, was dieser Installer auf dem Rechner eingerichtet hat und welche Quellen er liest." }
 "fs:link" = "*=linked,process"
