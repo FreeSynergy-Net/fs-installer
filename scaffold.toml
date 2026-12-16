@@ -20,7 +20,7 @@ id = "0xa7c1f3d9b25e8046"
 provides = []
 
 [ci]
-release = "38cdfc317337da20c413e876b20f4d9d9915e317"
+release = "d987828f2cc4b0f264047ca77f720850b581641e"
 
 # person says who "me" is (every write of the other two is for a person only).
 [[module]]
