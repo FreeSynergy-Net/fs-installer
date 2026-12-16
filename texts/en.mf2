@@ -1,0 +1,10 @@
+# Words of the installer program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# Shared keys (manager-menu-*, manager-view-*, channel-label) come from the common set, not from here. No icon files here.
+installer-catalog-title = FreeSynergy Installer: offers
+installer-installed-title = FreeSynergy Installer: installed
+installer-sources-title = FreeSynergy Installer: sources
+installer-catalog-empty-title = Nothing offered
+installer-installed-empty-title = Nothing installed
+installer-installed-empty-text = Programs this installer puts on the computer appear here.
+installer-sources-empty-title = No sources
+installer-sources-empty-text = Add a signed catalog source to see its offers.

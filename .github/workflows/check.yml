@@ -13,6 +13,6 @@ concurrency:
 
 jobs:
   check:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@75d96558f59120bd64f752a2d91952bf788032cd
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@d987828f2cc4b0f264047ca77f720850b581641e
     with:
       blueprint: block

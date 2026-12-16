@@ -4,7 +4,7 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 
 - [ ] 15.12. land `unreviewed/installer-fill-r2` on main (advisor row for the commit; landing is C5's)
 - [ ] 15.12. the offer page shows an install action only when the module catalog declares the Reference field `package` (target Package): CUT-installer-round2 L-1 (fs-module-catalog `catalog/forms.json` has none yet); re-read this fill against it when L-1 lands
-- [ ] 15.12. `replaces = "fs-packages < 0.0.23"`: check against the fs-blueprint model (SCHNITT-documents-wikis H7 names a list `replaces = [...]`; `deny_unknown_fields` needs the field there)
+- [x] 15.12. (done 16.12., fs-blueprint check 0 errors) `replaces = "fs-packages < 0.0.23"`: check against the fs-blueprint model (SCHNITT-documents-wikis H7 names a list `replaces = [...]`; `deny_unknown_fields` needs the field there)
 - [ ] 15.12. packaging: `fs-blueprint package rpm` (Obsoletes/Provides), MSI (UpgradeCode of the old package), desktop file, frontend metainfo (generated, not hand-written), `[ci]` block, release workflows: after L-7 (0.7.0 consumer wave)
 - [ ] 15.12. Catalog entry (I-6b) once the package is in the dnf channel
 - [ ] 15.12. sample data `sample/catalog.toml` has no reader yet: check the import shape with the module catalog

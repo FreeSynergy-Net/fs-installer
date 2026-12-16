@@ -1,0 +1,10 @@
+# Worte des Installer-Programms (Unicode MessageFormat 2), ein Eintrag je Schluessel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+# Gemeinsame Schluessel (manager-menu-*, manager-view-*, channel-label) kommen aus dem gemeinsamen Satz, nicht von hier. Keine Symboldateien hier.
+installer-catalog-title = FreeSynergy Installer: Angebote
+installer-installed-title = FreeSynergy Installer: Installiert
+installer-sources-title = FreeSynergy Installer: Quellen
+installer-catalog-empty-title = Nichts im Angebot
+installer-installed-empty-title = Nichts installiert
+installer-installed-empty-text = Programme, die dieser Installer einrichtet, erscheinen hier.
+installer-sources-empty-title = Keine Quellen
+installer-sources-empty-text = Fuege eine signierte Katalogquelle hinzu, um ihr Angebot zu sehen.
