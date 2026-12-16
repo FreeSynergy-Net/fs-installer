@@ -1,0 +1,120 @@
+# The simple window of the installer: what the enabled sources offer, by name, with the chosen offer beside it. One page, so no list of
+# pages, and no command menus: the offers have no command today (`package.install` is not bound). Update, remove and the sources stay in
+# `installer.toml`. Data only. 16.12.2026, AI help (Claude Sonnet 5.5).
+# Pattern: Prototype - shaped after the template `shower` of fs-forms. Deviation: written out, because a fill cannot set the columns.
+schema = 4
+kind = "frontend"
+id = "installer-simple"
+extends = "net.freesynergy.Installer"
+exec = "fs-forms-run"
+title = "installer-title-simple"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "catalog@>=0.1.0, <0.2.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogEntry"
+scope = "all"
+
+[[source]]
+elem = "source:2"
+n = 2
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogEntry"
+scope = "{selected-list}"
+
+[[menu]]
+elem = "menu:program"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:help"
+kind = "standard-help"
+
+[[page]]
+elem = "page:offers"
+page = "offers"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:offers/split"
+at = "main"
+frame = "split"
+set = { axis = "row", sizes = "40 60" }
+
+# `columns = "none"` names no field: only the name of the offer stands in the list.
+[[page.place.place]]
+elem = "block:offers/list"
+at = "pane"
+block = "table"
+source = 1
+title = "installer-catalog-empty-title"
+text = "installer-catalog-empty-text"
+set = { columns = "none" }
+
+[[page.place.place]]
+elem = "block:offers/detail"
+at = "pane"
+block = "detail-page"
+source = 2
+
+[[page.place]]
+elem = "block:offers/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-catalog-empty-title"
+text = "installer-catalog-empty-text"
+
+[[message]]
+elem = "message:installer-title-simple/de"
+key = "installer-title-simple"
+lang = "de"
+text = "Installer: einfach"
+
+[[message]]
+elem = "message:installer-title-simple/en"
+key = "installer-title-simple"
+lang = "en"
+text = "Installer: simple"
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Programm"
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Program"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/de"
+key = "installer-catalog-empty-title"
+lang = "de"
+text = "Noch kein Angebot: eine Quelle neu lesen"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/en"
+key = "installer-catalog-empty-title"
+lang = "en"
+text = "Nothing offered yet: read a source again"
+
+[[message]]
+elem = "message:installer-catalog-empty-text/de"
+key = "installer-catalog-empty-text"
+lang = "de"
+text = "Hier steht, was die Quellen anbieten."
+
+[[message]]
+elem = "message:installer-catalog-empty-text/en"
+key = "installer-catalog-empty-text"
+lang = "en"
+text = "What the sources offer is listed here."

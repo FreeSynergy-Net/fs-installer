@@ -1,6 +1,6 @@
 # Words of the installer program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
 installer-title = Installer
-installer-title-store = Installer: tiles
+installer-title-simple = Installer: simple
 installer-menu-source = Source
 installer-view-offers = Offered
 installer-view-installed = Installed

@@ -1,7 +1,7 @@
 # fs-installer
 
 The installer program as a description only: no code. `scaffold.toml` names the modules `person`, `catalog` and `packages`. It has two
-frontends, each ONE window with the same three pages (switched in the list of pages at the left):
+frontends. The default one is ONE window with three pages (switched in the list of pages at the left):
 
 | page | shows | commands |
 |---|---|---|
@@ -9,10 +9,10 @@ frontends, each ONE window with the same three pages (switched in the list of pa
 | Installed | what this installer put on the computer | update, remove (asks first) |
 | Sources | the catalog sources | add, read again, remove (asks first) |
 
-| frontend | file | offers shown as |
+| frontend | file | shows |
 |---|---|---|
-| `installer-manager` (default) | `forms/installer.toml` | table |
-| `installer-store` ("Installer: tiles") | `forms/store.toml` | tiles; NOT drawn yet: module catalog serves no `tiles` form for `CatalogEntry` |
+| `installer-manager` (default) | `forms/installer.toml` | the three pages above |
+| `installer-simple` ("Installer: simple") | `forms/simple.toml` | one page: the offers by name, the chosen one beside it; no commands |
 
 The offer page draws no install command itself: the module `catalog` declares a Reference field `package` (target type `Package`), and the host asks the module `packages` (see `[[type]]` in `scaffold.toml`) what may be done. `sample/catalog.toml` is a fixed local sample catalog. Open items: `CHECKLIST.md`.
 

@@ -1,6 +1,6 @@
 # Worte des Installer-Programms (Unicode MessageFormat 2), ein Eintrag je Schluessel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
 installer-title = Installer
-installer-title-store = Installer: Kacheln
+installer-title-simple = Installer: einfach
 installer-menu-source = Quelle
 installer-view-offers = Angebot
 installer-view-installed = Installiert

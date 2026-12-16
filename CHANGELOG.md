@@ -7,7 +7,7 @@ Version = tag.
 Working version, only lightly tested, may change.
 
 - One window instead of three frontends: Offered, Installed and Sources are pages of the same window (`forms/installer.toml`); `--frontend installer-catalog|installer-installed|installer-sources` no longer exists. The menu View names the pages but cannot switch them yet (locked lines); use the list of pages.
-- A second frontend `installer-store` (offers as tiles). The host cannot draw it for offers yet: module catalog serves no `tiles` form for `CatalogEntry`.
+- A second frontend `installer-simple` ("Installer: simple"): one page with the offers by name and the chosen one beside it.
 - Written with AI help, Claude Sonnet 5.5.
 
 ## 0.0.1

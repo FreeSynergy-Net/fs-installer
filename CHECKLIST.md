@@ -25,6 +25,6 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [x] 16.12. one window: the three frontends are pages of one frontend, `forms/installer.toml` (16.12.: blueprint check 0 errors; pictures from the released packages)
 - [ ] 16.12. (C1, forms) a menu line `kind = "view"` that names a PAGE is locked "coming soon" (only blocks with views of their own follow the menu View); pages switch only through the page list
 - [ ] 16.12. (C1, forms) the place `empty` without a command speaks only when the WHOLE window has no record; `forms/*.toml` work around it with `title`/`text` on the list blocks
-- [ ] 16.12. (C3, fs-module-catalog) frontend `installer-store` needs the form `tiles@1` for `CatalogEntry` (today `rows` and `single-record` only): the host says `host-notice-source-type-unserved`
-- [ ] 16.12. (C1) the line "Installer: tiles" in the menu View is locked under `--picture` (window from files); check in a real window that the window owner switches the frontend
-- [ ] 16.12. (C1, blueprint/forms) `[[frontend]]` has no label field: settings and menu name a frontend by the `title` of its form file; and `store.toml` is a full copy of `installer.toml` (a description cannot extend another one)
+- [ ] 16.12. (C3, fs-module-catalog) a store-style frontend (offers as tiles) needs the form `tiles@1` for `CatalogEntry` (today `rows` and `single-record` only): add the frontend once it is served
+- [ ] 16.12. (C1) the line "Installer: simple" in the menu View is locked under `--picture` (window from files); check in a real window that the window owner switches the frontend
+- [ ] 16.12. (C1, blueprint/forms) `[[frontend]]` has no label field: settings and menu name a frontend by the `title` of its form file; and `simple.toml` repeats words and places of `installer.toml` (a description cannot extend another one)
