@@ -1,0 +1,453 @@
+# The same window as `installer.toml` (same pages, commands and words), only the offers stand store-style as tiles instead of a table.
+# A second frontend of the program, chosen in the menu View of the host. Data only. 16.12.2026, AI help (Claude Sonnet 5.5).
+# Pattern: Prototype - a copy of installer.toml. Deviation: a copy, because a frontend description cannot extend another one yet.
+# Limit: `tile-grid` draws the form `tiles@^1.0.0`; module catalog 0.7.0 serves CatalogEntry only as `rows` and `single-record`.
+schema = 4
+kind = "frontend"
+id = "installer-store"
+extends = "net.freesynergy.Installer"
+exec = "fs-forms-run"
+title = "installer-title-store"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "catalog@>=0.1.0, <0.2.0"
+
+[[requires]]
+elem = "requires:2"
+contract = "packages@>=0.1.0, <0.2.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogEntry"
+scope = "all"
+
+[[source]]
+elem = "source:2"
+n = 2
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogEntry"
+scope = "{selected-list}"
+
+[[source]]
+elem = "source:3"
+n = 3
+contract = "packages@>=0.1.0, <0.2.0"
+type = "Package"
+scope = "all"
+
+[[source]]
+elem = "source:4"
+n = 4
+contract = "packages@>=0.1.0, <0.2.0"
+type = "Package"
+scope = "{selected-list}"
+
+[[source]]
+elem = "source:5"
+n = 5
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSource"
+scope = "source"
+
+[[source]]
+elem = "source:6"
+n = 6
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSource"
+scope = "{selected-list}"
+
+[[menu]]
+elem = "menu:program"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:edit"
+kind = "menu"
+label = "manager-menu-edit"
+
+[[menu.entries]]
+elem = "menu:edit.update"
+kind = "command"
+source = 3
+command = "package.update"
+on = "selected"
+
+[[menu.entries]]
+elem = "menu:edit.delete"
+kind = "command"
+source = 3
+command = "package.uninstall"
+on = "selected"
+
+[[menu]]
+elem = "menu:source"
+kind = "menu"
+label = "installer-menu-source"
+
+[[menu.entries]]
+elem = "menu:source.create"
+kind = "command"
+source = 5
+command = "source.add"
+
+[[menu.entries]]
+elem = "menu:source.update"
+kind = "command"
+source = 5
+command = "source.refresh"
+on = "selected"
+
+[[menu.entries]]
+elem = "menu:source.delete"
+kind = "command"
+source = 5
+command = "source.remove"
+on = "selected"
+
+[[menu]]
+elem = "menu:view"
+kind = "menu"
+label = "manager-menu-view"
+
+[[menu.entries]]
+elem = "menu:view.offers"
+kind = "view"
+label = "installer-view-offers"
+view = "offers"
+
+[[menu.entries]]
+elem = "menu:view.installed"
+kind = "view"
+label = "installer-view-installed"
+view = "installed"
+
+[[menu.entries]]
+elem = "menu:view.sources"
+kind = "view"
+label = "installer-view-sources"
+view = "sources"
+
+[[menu]]
+elem = "menu:help"
+kind = "standard-help"
+
+[[page]]
+elem = "page:offers"
+page = "offers"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:offers/split"
+at = "main"
+frame = "split"
+set = { axis = "row" }
+
+[[page.place.place]]
+elem = "block:offers/list"
+at = "pane"
+block = "tile-grid"
+source = 1
+title = "installer-catalog-empty-title"
+text = "installer-catalog-empty-text"
+
+[[page.place.place]]
+elem = "block:offers/detail"
+at = "pane"
+block = "detail-page"
+source = 2
+
+[[page.place]]
+elem = "block:offers/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-catalog-empty-title"
+text = "installer-catalog-empty-text"
+
+[[page]]
+elem = "page:installed"
+page = "installed"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:installed/split"
+at = "main"
+frame = "split"
+set = { axis = "row", sizes = "40 60" }
+
+[[page.place.place]]
+elem = "block:installed/list"
+at = "pane"
+block = "grid"
+source = 3
+title = "installer-installed-empty-title"
+text = "installer-installed-empty-text"
+
+[[page.place.place]]
+elem = "block:installed/detail"
+at = "pane"
+block = "detail-page"
+source = 4
+
+[[page.place]]
+elem = "block:installed/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-installed-empty-title"
+text = "installer-installed-empty-text"
+
+[[page]]
+elem = "page:sources"
+page = "sources"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "frame:sources/split"
+at = "main"
+frame = "split"
+set = { axis = "row", sizes = "40 60" }
+
+[[page.place.place]]
+elem = "block:sources/list"
+at = "pane"
+block = "grid"
+source = 5
+
+[[page.place.place]]
+elem = "block:sources/detail"
+at = "pane"
+block = "detail-page"
+source = 6
+
+[[page.place]]
+elem = "block:sources/empty"
+at = "empty"
+block = "empty-state"
+title = "installer-sources-empty-title"
+text = "installer-sources-empty-text"
+
+[[action]]
+elem = "action:package.update"
+at = "block:installed/detail"
+trigger = "menu"
+source = 4
+command = "package.update"
+
+[[action]]
+elem = "action:package.delete"
+at = "block:installed/detail"
+trigger = "menu"
+source = 4
+command = "package.uninstall"
+confirm = "confirm"
+
+[[action]]
+elem = "action:source.create"
+at = "block:sources/empty"
+trigger = "activate"
+source = 5
+command = "source.add"
+
+# Reading a source again asks first: without a question the host has no dialog for a command that takes only the chosen record.
+
+[[action]]
+elem = "action:source.update"
+at = "block:sources/detail"
+trigger = "menu"
+source = 6
+command = "source.refresh"
+confirm = "confirm"
+
+[[action]]
+elem = "action:source.delete"
+at = "block:sources/detail"
+trigger = "menu"
+source = 6
+command = "source.remove"
+confirm = "confirm"
+
+[[view]]
+elem = "view:offers"
+view = "offers"
+
+[[view]]
+elem = "view:installed"
+view = "installed"
+
+[[view]]
+elem = "view:sources"
+view = "sources"
+
+[[message]]
+elem = "message:installer-title-store/de"
+key = "installer-title-store"
+lang = "de"
+text = "Installer: Kacheln"
+
+[[message]]
+elem = "message:installer-title-store/en"
+key = "installer-title-store"
+lang = "en"
+text = "Installer: tiles"
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Name"
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Name"
+
+[[message]]
+elem = "message:manager-menu-edit/de"
+key = "manager-menu-edit"
+lang = "de"
+text = "Bearbeiten"
+
+[[message]]
+elem = "message:manager-menu-edit/en"
+key = "manager-menu-edit"
+lang = "en"
+text = "Edit"
+
+[[message]]
+elem = "message:installer-menu-source/de"
+key = "installer-menu-source"
+lang = "de"
+text = "Quelle"
+
+[[message]]
+elem = "message:installer-menu-source/en"
+key = "installer-menu-source"
+lang = "en"
+text = "Source"
+
+[[message]]
+elem = "message:manager-menu-view/de"
+key = "manager-menu-view"
+lang = "de"
+text = "Ansicht"
+
+[[message]]
+elem = "message:manager-menu-view/en"
+key = "manager-menu-view"
+lang = "en"
+text = "View"
+
+[[message]]
+elem = "message:installer-view-offers/de"
+key = "installer-view-offers"
+lang = "de"
+text = "Angebot"
+
+[[message]]
+elem = "message:installer-view-offers/en"
+key = "installer-view-offers"
+lang = "en"
+text = "Offered"
+
+[[message]]
+elem = "message:installer-view-installed/de"
+key = "installer-view-installed"
+lang = "de"
+text = "Installiert"
+
+[[message]]
+elem = "message:installer-view-installed/en"
+key = "installer-view-installed"
+lang = "en"
+text = "Installed"
+
+[[message]]
+elem = "message:installer-view-sources/de"
+key = "installer-view-sources"
+lang = "de"
+text = "Quellen"
+
+[[message]]
+elem = "message:installer-view-sources/en"
+key = "installer-view-sources"
+lang = "en"
+text = "Sources"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/de"
+key = "installer-catalog-empty-title"
+lang = "de"
+text = "Noch kein Angebot: eine Quelle neu lesen"
+
+[[message]]
+elem = "message:installer-catalog-empty-title/en"
+key = "installer-catalog-empty-title"
+lang = "en"
+text = "Nothing offered yet: read a source again"
+
+[[message]]
+elem = "message:installer-catalog-empty-text/de"
+key = "installer-catalog-empty-text"
+lang = "de"
+text = "Hier steht, was die Quellen anbieten."
+
+[[message]]
+elem = "message:installer-catalog-empty-text/en"
+key = "installer-catalog-empty-text"
+lang = "en"
+text = "What the sources offer is listed here."
+
+[[message]]
+elem = "message:installer-installed-empty-title/de"
+key = "installer-installed-empty-title"
+lang = "de"
+text = "Noch nichts installiert"
+
+[[message]]
+elem = "message:installer-installed-empty-title/en"
+key = "installer-installed-empty-title"
+lang = "en"
+text = "Nothing installed yet"
+
+[[message]]
+elem = "message:installer-installed-empty-text/de"
+key = "installer-installed-empty-text"
+lang = "de"
+text = "Was dieser Installer einrichtet, steht hier."
+
+[[message]]
+elem = "message:installer-installed-empty-text/en"
+key = "installer-installed-empty-text"
+lang = "en"
+text = "What this installer sets up is listed here."
+
+[[message]]
+elem = "message:installer-sources-empty-title/de"
+key = "installer-sources-empty-title"
+lang = "de"
+text = "Keine Quelle"
+
+[[message]]
+elem = "message:installer-sources-empty-title/en"
+key = "installer-sources-empty-title"
+lang = "en"
+text = "No source"
+
+[[message]]
+elem = "message:installer-sources-empty-text/de"
+key = "installer-sources-empty-text"
+lang = "de"
+text = "Eine Quelle hinzufügen."
+
+[[message]]
+elem = "message:installer-sources-empty-text/en"
+key = "installer-sources-empty-text"
+lang = "en"
+text = "Add a source."

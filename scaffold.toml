@@ -48,18 +48,13 @@ module = "catalog"
 name = "Package"
 module = "packages"
 
-# The first frontend is the one that opens.
+# Each frontend is one window with the pages offers, installed and sources. The first opens; the second differs in the offers only (tiles).
 [[frontend]]
-standard = "installer-catalog"
-layout = "forms/catalog.fill.toml"
+standard = "installer-manager"
+layout = "forms/installer.toml"
 covers = "all"
 
 [[frontend]]
-standard = "installer-installed"
-layout = "forms/installed.toml"
-covers = "all"
-
-[[frontend]]
-standard = "installer-sources"
-layout = "forms/sources.toml"
+standard = "installer-store"
+layout = "forms/store.toml"
 covers = "all"
