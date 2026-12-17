@@ -4,6 +4,16 @@ Version = tag.
 
 ## Unreleased
 
+## 0.0.2
+
+Working version, only lightly tested, may change.
+
+- One window with the pages Offered, Installed and Sources (menu View). A second, simple frontend lists the offers by name.
+- Needs fs-starter 0.11.0, the modules catalog 0.10.0, packages 0.3.0 and person 0.7.2 or newer. The main window package comes along on install; the simple one is a separate package.
+- Removes the three old window packages (catalog, installed, sources) and the old fs-packages.
+- Known limits: offers appear only after a source has been read, from the Sources page (select a source, then read it again); the empty offers page has no button for that yet. The first read is not asked or repeated automatically by this description, and there are no settings for it yet. There is no Open action for an installed program. Install, open and uninstall from this exact description were not tried end to end. On Windows only the main package is built (no separate window packages) and nothing was tried there.
+- Written with AI help, Claude Sonnet 5.5.
+
 Working version, only lightly tested, may change.
 
 - One window instead of three frontends: Offered, Installed and Sources are pages of the same window (`forms/installer.toml`); `--frontend installer-catalog|installer-installed|installer-sources` no longer exists. The menu View names the pages but cannot switch them yet (locked lines); use the list of pages.

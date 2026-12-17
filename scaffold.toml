@@ -3,13 +3,14 @@ schema = 2
 
 [program]
 name = "installer"
-version = "0.0.1"
+version = "0.0.2"
 skeleton = "0.1.0"
+starter_min = "0.11.0"
 capability = "store"
 categories = ["System", "PackageManager"]
 icon = "system-software-install"
 # The legacy program fs-packages is replaced by this package: packaging turns `replaces` into the rpm Obsoletes/Provides and the MSI Upgrade row (the UpgradeCode of the old package).
-replaces = [{ id = "fs-packages", below = "0.1.0", kind = "app" }]
+replaces = [{ id = "fs-packages", below = "0.1.0", kind = "app" }, { id = "fs-frontend-installer-installer-catalog", below = "0.0.2" }, { id = "fs-frontend-installer-installer-installed", below = "0.0.2" }, { id = "fs-frontend-installer-installer-sources", below = "0.0.2" }]
 summary = { en = "Install, update and remove programs", de = "Programme installieren, aktualisieren und entfernen" }
 description = { en = "Programs from signed catalog sources: see what is offered, what this installer put on the computer, and which sources it reads.", de = "Programme aus signierten Katalogquellen: sehen, was angeboten wird, was dieser Installer auf dem Rechner eingerichtet hat und welche Quellen er liest." }
 "fs:link" = "*=linked,process"
@@ -26,19 +27,19 @@ release = "d987828f2cc4b0f264047ca77f720850b581641e"
 [[module]]
 name = "person"
 kind = "standard"
-version = "0.4.0"
+version = "0.7.2"
 
 # catalog: the signed sources and what they offer.
 [[module]]
 name = "catalog"
 kind = "standard"
-version = "0.7.0"
+version = "0.10.0"
 
 # packages: what is installed here, and the install jobs. It reads the offers of catalog.
 [[module]]
 name = "packages"
 kind = "standard"
-version = "0.1.2"
+version = "0.3.0"
 
 [[type]]
 name = "CatalogEntry"
@@ -53,6 +54,7 @@ module = "packages"
 standard = "installer-manager"
 layout = "forms/installer.toml"
 covers = "all"
+recommended = true
 
 [[frontend]]
 standard = "installer-simple"
