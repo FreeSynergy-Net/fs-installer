@@ -28,6 +28,7 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 16.12. (C3, fs-module-catalog) a store-style frontend (offers as tiles) needs the form `tiles@1` for `CatalogEntry` (today `rows` and `single-record` only): add the frontend once it is served
 - [ ] 16.12. (C1) the line "Installer: simple" in the menu View is locked under `--picture` (window from files); check in a real window that the window owner switches the frontend
 - [ ] 16.12. (C1, blueprint/forms) `[[frontend]]` has no label field: settings and menu name a frontend by the `title` of its form file; and `simple.toml` repeats words and places of `installer.toml` (a description cannot extend another one)
-- [ ] 17.12. (gate T4) install, open and uninstall one program from the released 0.0.2 window in a fresh account
+- [ ] 17.12. (gate T4) install, open and uninstall one program from the released 0.0.2 window in a fresh account (17.12.: install and open of fs-data seen once before the release; uninstall not tried)
 - [ ] 17.12. rpm: the blueprint tool can only `Recommends` one frontend (no `Requires`, not both); installer-simple is not installed with fs-installer
 - [ ] 17.12. Windows: no frontend MSI is built or tried
+- [ ] 17.12. (C1, starter/forms) half-width window: offer list and detail wrap letter by letter and overlap

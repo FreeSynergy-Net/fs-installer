@@ -33,7 +33,7 @@ version = "0.7.2"
 [[module]]
 name = "catalog"
 kind = "standard"
-version = "0.10.0"
+version = "0.10.2"
 
 # packages: what is installed here, and the install jobs. It reads the offers of catalog.
 [[module]]
