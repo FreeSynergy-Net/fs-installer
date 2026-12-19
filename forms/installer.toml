@@ -251,6 +251,15 @@ source = 4
 command = "package.uninstall"
 confirm = "confirm"
 
+# The visible button "Read offers now" on the empty Offered page: no record named, so the module reads every enabled source.
+
+[[action]]
+elem = "action:offers.refresh"
+at = "block:offers/empty"
+trigger = "activate"
+source = 5
+command = "source.refresh"
+
 [[action]]
 elem = "action:source.create"
 at = "block:sources/empty"
@@ -455,3 +464,15 @@ elem = "message:installer-sources-empty-text/en"
 key = "installer-sources-empty-text"
 lang = "en"
 text = "Add a source."
+
+[[message]]
+elem = "message:source-refresh/de"
+key = "source-refresh"
+lang = "de"
+text = "Angebot jetzt lesen"
+
+[[message]]
+elem = "message:source-refresh/en"
+key = "source-refresh"
+lang = "en"
+text = "Read offers now"

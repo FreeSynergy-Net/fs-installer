@@ -4,6 +4,14 @@ Version = tag.
 
 ## Unreleased
 
+## 0.0.3
+
+Working version, only lightly tested, may change.
+
+- The empty Offered page now has a button "Read offers now" that reads every enabled source, so the offers appear without the Sources page. Needs fs-starter 0.14.0 or newer.
+- Not tried in a real window before release; if the button does not show, the Sources page route of 0.0.2 still works.
+- Written with AI help, Claude Sonnet 5.5.
+
 ## 0.0.2
 
 Working version, only lightly tested, may change.

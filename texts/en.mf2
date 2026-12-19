@@ -11,3 +11,4 @@ installer-installed-empty-title = Nothing installed yet
 installer-installed-empty-text = What this installer sets up is listed here.
 installer-sources-empty-title = No source
 installer-sources-empty-text = Add a source.
+source-refresh = Read offers now

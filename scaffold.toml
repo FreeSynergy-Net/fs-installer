@@ -3,9 +3,9 @@ schema = 2
 
 [program]
 name = "installer"
-version = "0.0.2"
+version = "0.0.3"
 skeleton = "0.1.0"
-starter_min = "0.11.0"
+starter_min = "0.14.0"
 capability = "store"
 categories = ["System", "PackageManager"]
 icon = "system-software-install"
