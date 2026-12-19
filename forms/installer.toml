@@ -103,7 +103,6 @@ elem = "menu:source.update"
 kind = "command"
 source = 5
 command = "source.refresh"
-on = "selected"
 
 [[menu.entries]]
 elem = "menu:source.delete"
