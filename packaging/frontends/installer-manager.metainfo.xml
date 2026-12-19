@@ -6,7 +6,7 @@
   <name>Installer installer-manager</name>
   <summary>Install, update and remove programs</summary>
   <requires>
-    <id version="0.0.3" compare="ge">net.freesynergy.Installer</id>
+    <id version="0.0.4" compare="ge">net.freesynergy.Installer</id>
   </requires>
   <custom>
     <value key="fs:frontend-id">installer-manager</value>

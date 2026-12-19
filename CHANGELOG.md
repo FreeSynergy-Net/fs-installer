@@ -2,7 +2,9 @@
 
 Version = tag.
 
-## Unreleased
+## 0.0.4
+
+Working version, only lightly tested, may change.
 
 - The menu line Source, Read again is no longer greyed without a chosen source: with none chosen it reads every enabled source (the Offered page has no source to choose). With a chosen source on the Sources page the context action still asks first.
 

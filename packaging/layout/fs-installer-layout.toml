@@ -3,7 +3,7 @@
 format = 2
 name = "fs-installer-layout"
 program = "installer"
-version = "0.0.3"
+version = "0.0.4"
 host = "fs-forms-run"
 
 [[file]]
