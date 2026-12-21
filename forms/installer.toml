@@ -155,7 +155,7 @@ navigation = "list-detail"
 elem = "frame:offers/split"
 at = "main"
 frame = "split"
-set = { axis = "row" }
+set = { axis = "row", sizes = "60 40" }
 
 [[page.place.place]]
 elem = "block:offers/list"
@@ -188,7 +188,7 @@ navigation = "list-detail"
 elem = "frame:installed/split"
 at = "main"
 frame = "split"
-set = { axis = "row", sizes = "40 60" }
+set = { axis = "row", sizes = "60 40" }
 
 [[page.place.place]]
 elem = "block:installed/list"
@@ -221,7 +221,7 @@ navigation = "list-detail"
 elem = "frame:sources/split"
 at = "main"
 frame = "split"
-set = { axis = "row", sizes = "40 60" }
+set = { axis = "row", sizes = "60 40" }
 
 [[page.place.place]]
 elem = "block:sources/list"
