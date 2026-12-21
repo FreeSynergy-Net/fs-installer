@@ -83,7 +83,7 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Installer UI defects from the window run are carded but not fixed
 - [ ] 21.12. Installer version 0.0.3 not tested in a real window · version 0.0.3 has no tests and was not drawn in a real window; a risk that the empty-state button is hidden if the page does not name the refresh command for the source
 - [ ] 21.12. Installer version tag and Windows runs · after landing, a version tag on main is needed to build the RPM and MSI; the Windows runs wait for the Windows host and the module MSIs; the packages MSI adapter is still open
-- [ ] 21.12. Installer window cannot install yet · the window shows real catalog data but cannot install; it blocks the installer acceptance
+- [ ] 21.12. Installer cannot install a program yet · Install fails because catalog and packages fields and state are missing, forms must draw the actions of a referred record, and the description is incomplete.
 - [ ] 21.12. Installer Windows channel · No MSI channel exists for Windows yet; the Windows host work is open
 - [ ] 21.12. Menu "Update" source click may open an empty dialog · the menu line for updating a source may open a dialog with an empty optional id instead of running at once; a card for the forms repo is needed if so
 - [ ] 21.12. Offers, installed and sources as views of one program in one window · User decision 16.12, no frontend flag; programs with several frontends let the settings choose (started)
@@ -99,3 +99,16 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Installer window: no feedback after install and other display faults · After install there is no feedback and the button stays; the refresh dialog shows the command id and an empty Short name field; Install and Cancel are cut off at the bottom; columns are too narrow after selecting a row; read states and booleans show raw (proposed repo: fs-installer, not on the allowed list)
 - [ ] 21.12. Installer: no question before uninstall or source removal · A yes/no/later question form is missing; "remember" only where there is no security question
 - [ ] 21.12. New installer program as pure description; code moves from fs-packages into module and library · Program name fs-installer; forms I-F1 to I-F4 in fs-forms commit 18c182db; code of 34,567 lines moves; the new package replaces fs-packages; the old installer works until then (started)
+- [ ] 21.12. Fresh account shows no sources and no offers · Cause: no person "me" on the account; the fix needs the forms Edit page and starter 0.10.0; the first start shows form=me as failed.
+- [ ] 21.12. Installer 0.0.4 tag not set · The source update fix is on a branch and needs installer version 0.0.4; no tag or merge yet.
+- [ ] 21.12. Installer blueprint check errors · The blueprint check shows six errors (capability, ci-release, contract, modules catalog and packages, settings.toml); the fix is not quick and needs a decision. (decision needed)
+- [ ] 21.12. Installer buttons with referenced actions · Build the installer's referenced-actions port and its buttons; the installer 0.11.1 branch was not tagged.
+- [ ] 21.12. Installer content lives only on a branch · Main holds only the licence files; the real content (scaffold file, forms, readme) sits on a branch and still has to land. (started)
+- [ ] 21.12. Installer steps IO-3 to IO-9 · Remaining installer steps of the install-from-offer design; IO-3 landed, IO-2 end-to-end against the real door is pending.
+- [ ] 21.12. Installer text for an outdated version · The text "a newer version is available; this one gets no fixes" must be a text object in the installer.
+- [ ] 21.12. Installer confirm action showing `with` · A branch adds forms `with` to the install confirm; requirement entries in the catalog only after the window shows them. (started)
+- [ ] 21.12. Ordered list to "ready to start" · Decide repo name and first OS door; port installer repos to 0.6.0; PK-6 catalog service; PK-9 and PK-10 packages service; templates; starter run_linked; bundle; program description; then full test and one security review; picture check (install, remove).
+- [ ] 21.12. Installer selection form "frontend missing" and checkbox list of frontends · The install form I-F2 needs the "frontend missing" selection and a checkbox list of frontends.
+- [ ] 21.12. Installer shows raw dnf error instead of "what is missing and what to do" · Build error classes with message texts.
+- [ ] 21.12. Installer: system-wide installation like a Fedora package, with priority · Installer first, because without it programs cannot be tested; check RPM and dnf repo, Windows accordingly; not in the home folder.
+- [ ] 21.12. Offers marked "(simple)" need a readable name or must not show · Catalog data must give a readable name or the offers must be hidden.
