@@ -39,3 +39,63 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. (C3, not proven) the real system password dialog (polkit) of an install is not yet seen in a window: in a container the polkit rule and dnf work, but no command caller without a window answered `package.install`; to be seen the next time a person installs from the window
 - [ ] 21.12. (C3) after a successful install the offer page keeps showing Install until the row is selected again (no state refresh); needs the forms host to re-read the referred record after a job ends (card at fs-kernel-forms)
 - [ ] 21.12. (C3) show the `why` text of the new job in the window (the module records it; no place in the forms shows a job field yet)
+- [ ] 21.12. Apt and deb channel · An apt or deb channel does not exist, only rpm
+- [ ] 21.12. Ask before an internet read, and offer automatic repeats · A program that fetches from the internet asks "read now?" and "read automatically every <number> <hours|days|months>"; the choice is a changeable setting, not a refusal
+- [ ] 21.12. Cancelled or refused password gives no sentence · a cancelled or refused password dialog shows no sentence, and a successful install shows no success sentence; the starter side of the job follow is done
+- [ ] 21.12. Cards not needed for ready to start: desktop links PK-11, timer PK-12, Windows I-4 and I-5b, TUF root (module refuses tuf today)
+- [ ] 21.12. Catalog entry for the installer · A catalog entry for the installer program is still to be written
+- [ ] 21.12. Catalog entry still points to version 0.0.2 · the catalog entry for the in-installer catalog view still points at version 0.0.2; the package manager route uses the channel and is fine
+- [ ] 21.12. Checklist item I-6b is used twice (installer package and the signature security fix of 07.12) · rename one
+- [ ] 21.12. Checklist line on offers reading stays open · the checklist line "offers can only be read again" stays open until first-start reading exists
+- [ ] 21.12. Data offers are read only with one sample kind · the installer shows read-only data with the sample kind "Books" only
+- [ ] 21.12. Each program shows what it can load · A program shows, filtered, what it can load from the catalog, with update and install
+- [ ] 21.12. End-to-end installer proof INST-10 · In a fresh Linux container: offer, click, polkit, installed, program starts; record the start command. Needs the installer items landed and the 0.7.0 chain published
+- [ ] 21.12. Field for replaces unverified · The replaces field may be a string (proposal) or a list (other proposal); the installer build tool may reject it (decision needed)
+- [ ] 21.12. Freesynergy filesystem offer · The offer needs a GitHub release and a signature, and the texts repo must be renamed
+- [ ] 21.12. Frontend rpm has no weak dependency for its frontends · Install from the catalog brings no window; requires lines are hand-written and bump does not update them (card)
+- [ ] 21.12. Gate T2: replaces (obsoletes) for the three old installer frontend packages · Required before the 0.0.2 tag
+- [ ] 21.12. Gate T4: install bound and seen once for real · Packages 0.2.0 and catalog 0.8.0
+- [ ] 21.12. Half-width window unreadable · at half width the offer list and the detail are unreadable
+- [ ] 21.12. Installer 0.0.2 with floors and settings rows · Version 0.0.2 raises the requirement floors (starter, person 0.7.2), adds settings rows, replaces the old frontends, and follows the chain plan (started)
+- [ ] 21.12. Installer as a pure description · scaffold, forms, texts, icon names, sample data, rpm and MSI packaging, no code; fill landing pending a re-read (started)
+- [ ] 21.12. Installer capability key and contract text not decided · A new installer capability key and an installer programs contract are optional; not needed to get green (decision needed)
+- [ ] 21.12. Installer card branch installer-cards-r3 · its lines are in main except later ones; check before deleting the branch
+- [ ] 21.12. Installer chain step 1: catalog package field and hiding of component offers · Package field in the catalog entry; offers of kind component are not listed (started)
+- [ ] 21.12. Installer checklist cards for the next version · the checklist cards are: tests T1 and T4, half-width layout, the frontend list recommends only one frontend, and no Windows frontend MSI
+- [ ] 21.12. Installer description: one action per program on the normal view · Install, then Open, then uninstall; after steps 1 to 3
+- [ ] 21.12. Installer fill for the manager template · installer fill; program repo is fs-installer, not the old packages repo
+- [ ] 21.12. Installer loads all system packages on Linux · Installer loads all packages, not only ours, with a filter "ours only" as default option
+- [ ] 21.12. Installer main is one window, not tagged; served version is 0.0.1 · the one-window merge (72b52fb1) waits for the tag
+- [ ] 21.12. Installer manages resources · Icons, themes, fonts and models are managed by the installer, not by a program of their own
+- [ ] 21.12. Installer offers empty for new users until first-start reading · covered by the first-start reading step in the starter list; the source refresh is a settings-driven step
+- [ ] 21.12. Installer on Windows and Apple, mobile prepared · The same for Windows and Apple; iOS and Android at least prepared
+- [ ] 21.12. Installer one-window view menu entries locked "coming soon" · the installer one-window description gets view-menu entries that are locked as "coming soon", so only the page list on the left works
+- [ ] 21.12. Installer packaging and bundle catalog rows · description with the reference field, rpm packaging, bundle rows kind fill, start command
+- [ ] 21.12. Installer program repo does not exist; name decision: user named fs-installer, but the name fs-packages is still given to the program by retired-names · level 3 must give one word (decision needed)
+- [ ] 21.12. Installer publish runs name the installer until the repository line lands · Publish runs must name fs-installer until the repository line for it lands
+- [ ] 21.12. Installer release r6 · the installer release r6 was queued (started)
+- [ ] 21.12. Installer replaces the old fs-packages program · A new package may replace the old fs-packages at once (replaces, covering every released legacy version); the release notes say plainly that it removes the old one and what does not work yet
+- [ ] 21.12. Installer round 2 running · Linux and Windows installer packages in round 2 (started)
+- [ ] 21.12. Installer rows L-1, L-3, L-5, L-8 and the OS rpm package · open items of the installer lane
+- [ ] 21.12. Installer simple frontend has a dead-end empty page · Needs a command for its empty page
+- [ ] 21.12. Installer step I-4 Windows read and I-5b Windows installer: no Windows object or repo
+- [ ] 21.12. Installer step I-6a program description and I-6b package plus catalog entry plus review; the catalog lists only fs-packages
+- [ ] 21.12. Installer UI defects from the window run are carded but not fixed
+- [ ] 21.12. Installer version 0.0.3 not tested in a real window · version 0.0.3 has no tests and was not drawn in a real window; a risk that the empty-state button is hidden if the page does not name the refresh command for the source
+- [ ] 21.12. Installer version tag and Windows runs · after landing, a version tag on main is needed to build the RPM and MSI; the Windows runs wait for the Windows host and the module MSIs; the packages MSI adapter is still open
+- [ ] 21.12. Installer window cannot install yet · the window shows real catalog data but cannot install; it blocks the installer acceptance
+- [ ] 21.12. Installer Windows channel · No MSI channel exists for Windows yet; the Windows host work is open
+- [ ] 21.12. Menu "Update" source click may open an empty dialog · the menu line for updating a source may open a dialog with an empty optional id instead of running at once; a card for the forms repo is needed if so
+- [ ] 21.12. Offers, installed and sources as views of one program in one window · User decision 16.12, no frontend flag; programs with several frontends let the settings choose (started)
+- [ ] 21.12. One-process bundle with catalog, packages and person · Picture: one package installed from the reference catalog
+- [ ] 21.12. Packaging generated by the blueprint tool · RPM obsoletes and provides, MSI upgrade identifier, desktop file, metainfo, CI and release workflows are still to be generated; a packaging card exists
+- [ ] 21.12. Placeholder offer texts · Placeholder offer texts need an honest working-version line; the installed.toml template becomes a forms fill-operation card
+- [ ] 21.12. Programs separated from libraries in the catalog · People want only programs; libraries are installed afterwards; the installer shows programs only by default
+- [ ] 21.12. Release workflow for the installer · Copy the release workflow of the data-program sibling (kind data, RPM and one Windows MSI); the program has no code so it cannot be kind app
+- [ ] 21.12. Remove the old installed.toml and updates.toml after one import · the installed set moves to the packages module store as AS2; one import of the old TOML files, then the legacy package program is replaced
+- [ ] 21.12. Requirements trait placement · Move the Requirements trait and objects into fs-kernel-os PackageSystem later
+- [ ] 21.12. Sample catalog has no shape check · The sample catalog file was added without a reader or shape check
+- [ ] 21.12. Which frontend installs with a program · Only the recommended frontend is installed with a program; a decision is needed that a second real frontend installs too, marked in the people catalog; the owning repo is not named in the source (decision needed)
+- [ ] 21.12. Installer window: no feedback after install and other display faults · After install there is no feedback and the button stays; the refresh dialog shows the command id and an empty Short name field; Install and Cancel are cut off at the bottom; columns are too narrow after selecting a row; read states and booleans show raw (proposed repo: fs-installer, not on the allowed list)
+- [ ] 21.12. Installer: no question before uninstall or source removal · A yes/no/later question form is missing; "remember" only where there is no security question
+- [ ] 21.12. New installer program as pure description; code moves from fs-packages into module and library · Program name fs-installer; forms I-F1 to I-F4 in fs-forms commit 18c182db; code of 34,567 lines moves; the new package replaces fs-packages; the old installer works until then (started)
