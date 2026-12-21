@@ -1,5 +1,5 @@
 # The simple window of the installer: what the enabled sources offer, by name, with the chosen offer beside it. One page, so no list of
-# pages, and no command menus: the offers have no command today (`package.install` is not bound). Update, remove and the sources stay in
+# pages, and no command menus. The install button comes from the host (the Reference field `package`); the empty page asks to read the offers now and how often. Update, remove and the sources stay in
 # `installer.toml`. Data only. 16.12.2026, AI help (Claude Sonnet 5.5).
 # Pattern: Prototype - shaped after the template `shower` of fs-forms. Deviation: written out, because a fill cannot set the columns.
 schema = 4
@@ -27,6 +27,20 @@ n = 2
 contract = "catalog@>=0.1.0, <0.2.0"
 type = "CatalogEntry"
 scope = "{selected-list}"
+
+[[source]]
+elem = "source:3"
+n = 3
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSource"
+scope = "source"
+
+[[source]]
+elem = "source:4"
+n = 4
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSchedule"
+scope = "schedule"
 
 [[menu]]
 elem = "menu:program"
@@ -71,6 +85,50 @@ block = "empty-state"
 title = "installer-catalog-empty-title"
 text = "installer-catalog-empty-text"
 
+# The same buttons as the installer window: read now, and the questions for reading by itself.
+
+[[action]]
+elem = "action:offers.refresh.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 3
+command = "source.refresh"
+
+[[action]]
+elem = "action:offers.schedule.set.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 4
+command = "schedule.set"
+
+[[action]]
+elem = "action:offers.schedule.off.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 4
+command = "schedule.off"
+
+[[action]]
+elem = "action:offers.refresh"
+at = "block:offers/empty"
+trigger = "activate"
+source = 3
+command = "source.refresh"
+
+[[action]]
+elem = "action:offers.schedule.set.empty"
+at = "block:offers/empty"
+trigger = "activate"
+source = 4
+command = "schedule.set"
+
+[[action]]
+elem = "action:offers.schedule.off.empty"
+at = "block:offers/empty"
+trigger = "activate"
+source = 4
+command = "schedule.off"
+
 [[message]]
 elem = "message:installer-title-simple/de"
 key = "installer-title-simple"
@@ -111,10 +169,34 @@ text = "Nothing offered yet: read a source again"
 elem = "message:installer-catalog-empty-text/de"
 key = "installer-catalog-empty-text"
 lang = "de"
-text = "Hier steht, was die Quellen anbieten."
+text = "Hier steht nichts, und der Grund kann einer von diesen sein: keine Quelle ist eingeschaltet, noch keine Quelle wurde gelesen, das letzte Lesen ist fehlgeschlagen, oder die Quellen bieten wirklich nichts an. Das Angebot jetzt lesen, oder festlegen, wie oft es von selbst gelesen wird."
 
 [[message]]
 elem = "message:installer-catalog-empty-text/en"
 key = "installer-catalog-empty-text"
 lang = "en"
-text = "What the sources offer is listed here."
+text = "Nothing is listed here, and the reason can be one of these: no source is switched on, no source was read yet, the last read failed, or the sources really offer nothing. Read the offers now, or choose how often they are read by themselves."
+
+[[message]]
+elem = "message:schedule-set/de"
+key = "schedule-set"
+lang = "de"
+text = "Automatisch lesen, alle …"
+
+[[message]]
+elem = "message:schedule-set/en"
+key = "schedule-set"
+lang = "en"
+text = "Read automatically every …"
+
+[[message]]
+elem = "message:schedule-off/de"
+key = "schedule-off"
+lang = "de"
+text = "Nicht automatisch lesen"
+
+[[message]]
+elem = "message:schedule-off/en"
+key = "schedule-off"
+lang = "en"
+text = "Do not read automatically"

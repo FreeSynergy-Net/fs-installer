@@ -2,6 +2,14 @@
 
 Version = tag.
 
+## Unreleased
+
+Working version, only lightly tested, may change.
+
+- The empty Offered page (both windows) names the possible reasons in one text, keeps the button "Read offers now", and adds the two questions for reading by itself: "Read automatically every …" (`schedule.set`: a number and hours, days or months) and "Do not read automatically" (`schedule.off`). The same buttons stand on the list block, because that block speaks when the page has no row. Texts in en and de.
+- Not tried in a real window. The page cannot say which single reason holds (see CHECKLIST.md).
+- Written with AI help, Claude Sonnet 5.5.
+
 ## 0.0.4
 
 Working version, only lightly tested, may change.

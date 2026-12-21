@@ -64,6 +64,13 @@ contract = "catalog@>=0.1.0, <0.2.0"
 type = "CatalogSource"
 scope = "{selected-list}"
 
+[[source]]
+elem = "source:7"
+n = 7
+contract = "catalog@>=0.1.0, <0.2.0"
+type = "CatalogSchedule"
+scope = "schedule"
+
 [[menu]]
 elem = "menu:program"
 kind = "standard-program"
@@ -259,6 +266,44 @@ trigger = "activate"
 source = 5
 command = "source.refresh"
 
+# Beside it, the two questions of the empty offers: read automatically every <number> <hours|days|months> (schedule.set) or not (schedule.off).
+# The list block carries the same buttons because that is the block that speaks when the Offered page has no row.
+
+[[action]]
+elem = "action:offers.refresh.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 5
+command = "source.refresh"
+
+[[action]]
+elem = "action:offers.schedule.set.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 7
+command = "schedule.set"
+
+[[action]]
+elem = "action:offers.schedule.off.list"
+at = "block:offers/list"
+trigger = "activate"
+source = 7
+command = "schedule.off"
+
+[[action]]
+elem = "action:offers.schedule.set.empty"
+at = "block:offers/empty"
+trigger = "activate"
+source = 7
+command = "schedule.set"
+
+[[action]]
+elem = "action:offers.schedule.off.empty"
+at = "block:offers/empty"
+trigger = "activate"
+source = 7
+command = "schedule.off"
+
 [[action]]
 elem = "action:source.create"
 at = "block:sources/empty"
@@ -408,13 +453,13 @@ text = "Nothing offered yet: read a source again"
 elem = "message:installer-catalog-empty-text/de"
 key = "installer-catalog-empty-text"
 lang = "de"
-text = "Hier steht, was die Quellen anbieten."
+text = "Hier steht nichts, und der Grund kann einer von diesen sein: keine Quelle ist eingeschaltet, noch keine Quelle wurde gelesen, das letzte Lesen ist fehlgeschlagen, oder die Quellen bieten wirklich nichts an. Das Angebot jetzt lesen, oder festlegen, wie oft es von selbst gelesen wird."
 
 [[message]]
 elem = "message:installer-catalog-empty-text/en"
 key = "installer-catalog-empty-text"
 lang = "en"
-text = "What the sources offer is listed here."
+text = "Nothing is listed here, and the reason can be one of these: no source is switched on, no source was read yet, the last read failed, or the sources really offer nothing. Read the offers now, or choose how often they are read by themselves."
 
 [[message]]
 elem = "message:installer-installed-empty-title/de"
@@ -475,3 +520,27 @@ elem = "message:source-refresh/en"
 key = "source-refresh"
 lang = "en"
 text = "Read offers now"
+
+[[message]]
+elem = "message:schedule-set/de"
+key = "schedule-set"
+lang = "de"
+text = "Automatisch lesen, alle …"
+
+[[message]]
+elem = "message:schedule-set/en"
+key = "schedule-set"
+lang = "en"
+text = "Read automatically every …"
+
+[[message]]
+elem = "message:schedule-off/de"
+key = "schedule-off"
+lang = "de"
+text = "Nicht automatisch lesen"
+
+[[message]]
+elem = "message:schedule-off/en"
+key = "schedule-off"
+lang = "en"
+text = "Do not read automatically"
