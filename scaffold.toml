@@ -3,7 +3,7 @@ schema = 2
 
 [program]
 name = "installer"
-version = "0.0.4"
+version = "0.0.5"
 skeleton = "0.1.0"
 starter_min = "0.14.0"
 capability = "store"
@@ -12,7 +12,7 @@ icon = "system-software-install"
 # The legacy program fs-packages is replaced by this package: packaging turns `replaces` into the rpm Obsoletes/Provides and the MSI Upgrade row (the UpgradeCode of the old package).
 replaces = [{ id = "fs-packages", below = "0.1.0", kind = "app" }, { id = "fs-frontend-installer-installer-catalog", below = "0.0.2" }, { id = "fs-frontend-installer-installer-installed", below = "0.0.2" }, { id = "fs-frontend-installer-installer-sources", below = "0.0.2" }]
 summary = { en = "Install, update and remove programs", de = "Programme installieren, aktualisieren und entfernen" }
-description = { en = "Look at the programs offered by signed catalog sources, at what this installer has put on your computer, and at the sources it reads. On the installed page you can update or remove a program (it asks first); on the sources page you can add, read again or remove a source. Installing straight from an offer does not work yet. Not released yet.", de = "Sieh dir an, welche Programme signierte Katalogquellen anbieten, was dieser Installer auf deinem Rechner eingerichtet hat und welche Quellen er liest. Bei den installierten Programmen kannst du aktualisieren oder entfernen (er fragt vorher nach), bei den Quellen kannst du welche hinzufügen, neu einlesen oder entfernen. Direkt aus einem Angebot zu installieren geht noch nicht. Noch nicht veröffentlicht." }
+description = { en = "Look at the programs offered by signed catalog sources, at what this installer has put on your computer, and at the sources it reads. On the installed page you can update or remove a program (it asks first); on the sources page you can add, read again or remove a source. Installing straight from an offer does not work yet. Working version, only lightly tested, may change.", de = "Sieh dir an, welche Programme signierte Katalogquellen anbieten, was dieser Installer auf deinem Rechner eingerichtet hat und welche Quellen er liest. Bei den installierten Programmen kannst du aktualisieren oder entfernen (er fragt vorher nach), bei den Quellen kannst du welche hinzufügen, neu einlesen oder entfernen. Direkt aus einem Angebot zu installieren geht noch nicht. Arbeitsversion, nur leicht getestet, kann sich ändern." }
 "fs:link" = "*=linked,process"
 
 [contract]
@@ -33,13 +33,13 @@ version = "0.7.2"
 [[module]]
 name = "catalog"
 kind = "standard"
-version = "0.10.2"
+version = "0.11.0"
 
 # packages: what is installed here, and the install jobs. It reads the offers of catalog.
 [[module]]
 name = "packages"
 kind = "standard"
-version = "0.3.0"
+version = "0.4.1"
 
 [[type]]
 name = "CatalogEntry"

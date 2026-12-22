@@ -82,7 +82,7 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Installer step I-6a program description and I-6b package plus catalog entry plus review; the catalog lists only fs-packages
 - [ ] 21.12. Installer UI defects from the window run are carded but not fixed
 - [ ] 21.12. Installer version 0.0.3 not tested in a real window · version 0.0.3 has no tests and was not drawn in a real window; a risk that the empty-state button is hidden if the page does not name the refresh command for the source
-- [ ] 21.12. Installer version tag and Windows runs · after landing, a version tag on main is needed to build the RPM and MSI; the Windows runs wait for the Windows host and the module MSIs; the packages MSI adapter is still open
+- [ ] 21.12. Installer version tag and Windows runs · after landing, a version tag on main is needed to build the RPM and MSI; the Windows runs wait for the Windows host and the module MSIs; the packages MSI adapter is still open (22.12.: 0.0.5 prepared on unreviewed/installer-005, tag after review)
 - [ ] 21.12. Installer window cannot install yet · the window shows real catalog data but cannot install; it blocks the installer acceptance
 - [ ] 21.12. Installer Windows channel · No MSI channel exists for Windows yet; the Windows host work is open
 - [ ] 21.12. Menu "Update" source click may open an empty dialog · the menu line for updating a source may open a dialog with an empty optional id instead of running at once; a card for the forms repo is needed if so

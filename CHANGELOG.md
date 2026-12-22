@@ -2,12 +2,14 @@
 
 Version = tag.
 
-## Unreleased
+## 0.0.5
 
 Working version, only lightly tested, may change.
 
 - The empty Offered page (both windows) names the possible reasons in one text, keeps the button "Read offers now", and adds the two questions for reading by itself: "Read automatically every …" (`schedule.set`: a number and hours, days or months) and "Do not read automatically" (`schedule.off`). The same buttons stand on the list block, because that block speaks when the page has no row. Texts in en and de.
 - The list of the three pages takes 60 % of the window and the detail 40 % (`sizes = "60 40"`), so the names and versions are readable at 1000 pixels (seen in a real window with the released starter 0.14.0; the offers page had no `sizes`, the two others 40/60). Written with AI help, Claude Sonnet 5.5.
+- Pins of the modules raised to what is tagged: catalog 0.11.0 (default sources as data; new read form `declared`; the forms and commands this installer uses are unchanged) and packages 0.4.1 (adds the command `package.open`, which no form here binds; the job form `rows` is 1.1.0). person stays 0.7.2. Not tried together in a real window.
+- The program description in the catalog now says "Working version, only lightly tested, may change." instead of "Not released yet.". It still says that installing straight from an offer does not work yet: nothing since 0.0.4 binds `package.install` here (see CHECKLIST.md).
 - Not tried in a real window. The page cannot say which single reason holds (see CHECKLIST.md).
 - Written with AI help, Claude Sonnet 5.5.
 
