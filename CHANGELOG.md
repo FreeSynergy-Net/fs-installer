@@ -2,6 +2,15 @@
 
 Version = tag.
 
+## 0.0.6
+
+Working version, only lightly tested, may change.
+
+- The program description no longer says that installing from an offer does not work: choose an offer, press Install, it asks first, then the system asks for your password (seen as far as the question in 0.0.4; the password step itself is not yet seen by a person). It also says that the offers page is empty until a source has been read once. Texts in en and de.
+- The list and the detail place of each page (offers, installed, sources) have their own `scope` name (`offers` / `offers-detail`, `installed` / `installed-detail`, `sources` / `sources-detail`). Before, all of them answered to `all` and shared one choice. This is a data-only try at the bold row that vanishes; not seen in a real window.
+- Not fixed here: the empty offers page draws no "Read offers now" button on a fresh profile and the dialog asks the optional "Kurzname"; both need fs-module-catalog (see CHECKLIST.md). The pin of packages stays 0.4.1; the installed page stays empty with it (form version mismatch fixed in packages 0.4.2).
+- Written with AI help, Claude Sonnet 5.5.
+
 ## 0.0.5
 
 Working version, only lightly tested, may change.

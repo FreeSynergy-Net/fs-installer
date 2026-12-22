@@ -3,7 +3,7 @@ schema = 2
 
 [program]
 name = "installer"
-version = "0.0.5"
+version = "0.0.6"
 skeleton = "0.1.0"
 starter_min = "0.14.0"
 capability = "store"
