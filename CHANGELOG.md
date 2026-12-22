@@ -8,7 +8,8 @@ Working version, only lightly tested, may change.
 
 - The program description no longer says that installing from an offer does not work: choose an offer, press Install, it asks first, then the system asks for your password (seen as far as the question in 0.0.4; the password step itself is not yet seen by a person). It also says that the offers page is empty until a source has been read once. Texts in en and de.
 - The list and the detail place of each page (offers, installed, sources) have their own `scope` name (`offers` / `offers-detail`, `installed` / `installed-detail`, `sources` / `sources-detail`). Before, all of them answered to `all` and shared one choice. This is a data-only try at the bold row that vanishes; not seen in a real window.
-- Not fixed here: the empty offers page draws no "Read offers now" button on a fresh profile and the dialog asks the optional "Kurzname"; both need fs-module-catalog (see CHECKLIST.md). The pin of packages stays 0.4.1; the installed page stays empty with it (form version mismatch fixed in packages 0.4.2).
+- Pins of the modules raised: packages 0.4.2 (fixes the installed page: the service now draws `rows@1.1.0`, so the rows show and Update/Remove can be chosen) and catalog 0.11.1 (the empty offers page carries `source.refresh` in `may`, so the window can draw the button "Read offers now"). The commands and `contract_version` 0.1.0 of both are unchanged; person stays 0.7.2. Not tried together in a real window.
+- Not fixed here: the dialog of "Read offers now" still asks the optional "Kurzname" (see CHECKLIST.md); the draw of the button itself is not yet seen with catalog 0.11.1.
 - Written with AI help, Claude Sonnet 5.5.
 
 ## 0.0.5
