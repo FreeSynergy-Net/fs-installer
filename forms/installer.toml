@@ -5,6 +5,7 @@
 # because a fill cannot give one window three pages with sources of their own.
 # The offer page draws no install command of its own: the module catalog declares a Reference field `package` with target type Package
 # (CUT-installer-round2 L-1); the host resolves the type to the module packages through [[type]] Package in scaffold.toml.
+# Every list and every detail place has its OWN `scope` name (switch `set = { scope = ... }`): without one the place answers to `all`, and a list and a detail page of the same page then share one choice (the refresh of one can clear the row chosen in the other).
 # The one head word `channel-label` names the first column of all three tables, so it is the neutral word "Name".
 schema = 4
 kind = "frontend"
@@ -162,6 +163,7 @@ elem = "block:offers/list"
 at = "pane"
 block = "table"
 source = 1
+set = { scope = "offers" }
 title = "installer-catalog-empty-title"
 text = "installer-catalog-empty-text"
 
@@ -170,6 +172,7 @@ elem = "block:offers/detail"
 at = "pane"
 block = "detail-page"
 source = 2
+set = { scope = "offers-detail" }
 
 [[page.place]]
 elem = "block:offers/empty"
@@ -195,6 +198,7 @@ elem = "block:installed/list"
 at = "pane"
 block = "grid"
 source = 3
+set = { scope = "installed" }
 title = "installer-installed-empty-title"
 text = "installer-installed-empty-text"
 
@@ -203,6 +207,7 @@ elem = "block:installed/detail"
 at = "pane"
 block = "detail-page"
 source = 4
+set = { scope = "installed-detail" }
 
 [[page.place]]
 elem = "block:installed/empty"
@@ -228,12 +233,14 @@ elem = "block:sources/list"
 at = "pane"
 block = "grid"
 source = 5
+set = { scope = "sources" }
 
 [[page.place.place]]
 elem = "block:sources/detail"
 at = "pane"
 block = "detail-page"
 source = 6
+set = { scope = "sources-detail" }
 
 [[page.place]]
 elem = "block:sources/empty"
@@ -257,7 +264,7 @@ source = 4
 command = "package.uninstall"
 confirm = "confirm"
 
-# The visible button "Read offers now" on the empty Offered page: no record named, so the module reads every enabled source.
+# The visible button "Read offers now" on the empty Offered page: no record named, so the module reads every enabled source. The host draws it only when the module's records say the person may `source.refresh` (the gate of `create_ask::offers`); that `may` and an optional `id` that is not asked (the dialog shows "Kurzname") are the module catalog's to give (card at fs-module-catalog), nothing here can force them.
 
 [[action]]
 elem = "action:offers.refresh"
