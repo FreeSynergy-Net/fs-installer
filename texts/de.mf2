@@ -14,3 +14,6 @@ installer-sources-empty-text = Eine Quelle hinzufügen.
 source-refresh = Angebot jetzt lesen
 schedule-set = Automatisch lesen, alle …
 schedule-off = Nicht automatisch lesen
+installer-status-waiting-password = Es wird auf dein Passwort gewartet: dein System zeigt ein Fenster, in dem du die Installation erlaubst.
+installer-status-running = Installieren ...
+installer-status-password-cancelled = Die Installation wurde nicht erlaubt (das Passwortfenster wurde geschlossen oder abgelehnt). Es wurde nichts geändert.

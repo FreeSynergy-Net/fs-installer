@@ -14,3 +14,6 @@ installer-sources-empty-text = Add a source.
 source-refresh = Read offers now
 schedule-set = Read automatically every …
 schedule-off = Do not read automatically
+installer-status-waiting-password = Waiting for your password: your system shows a window that asks you to allow the installation.
+installer-status-running = Installing ...
+installer-status-password-cancelled = The installation was not allowed (the password window was closed or refused). Nothing was changed.
