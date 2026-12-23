@@ -82,6 +82,12 @@ kind = "menu"
 label = "manager-menu-edit"
 
 [[menu.entries]]
+elem = "menu:edit.refresh"
+kind = "command"
+source = 5
+command = "source.refresh"
+
+[[menu.entries]]
 elem = "menu:edit.update"
 kind = "command"
 source = 3
