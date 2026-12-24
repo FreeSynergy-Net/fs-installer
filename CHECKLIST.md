@@ -53,7 +53,6 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Field for replaces unverified · The replaces field may be a string (proposal) or a list (other proposal); the installer build tool may reject it (decision needed)
 - [ ] 21.12. Freesynergy filesystem offer · The offer needs a GitHub release and a signature, and the texts repo must be renamed
 - [ ] 21.12. Frontend rpm has no weak dependency for its frontends · Install from the catalog brings no window; requires lines are hand-written and bump does not update them (card)
-- [ ] 21.12. Gate T2: replaces (obsoletes) for the three old installer frontend packages · Required before the 0.0.2 tag
 - [ ] 21.12. Gate T4: install bound and seen once for real · Packages 0.2.0 and catalog 0.8.0
 - [ ] 21.12. Half-width window unreadable · at half width the offer list and the detail are unreadable
 - [ ] 21.12. Installer 0.0.2 with floors and settings rows · Version 0.0.2 raises the requirement floors (starter, person 0.7.2), adds settings rows, replaces the old frontends, and follows the chain plan (started)
@@ -65,25 +64,17 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Installer description: one action per program on the normal view · Install, then Open, then uninstall; after steps 1 to 3
 - [ ] 21.12. Installer fill for the manager template · installer fill; program repo is fs-installer, not the old packages repo
 - [ ] 21.12. Installer loads all system packages on Linux · Installer loads all packages, not only ours, with a filter "ours only" as default option
-- [ ] 21.12. Installer main is one window, not tagged; served version is 0.0.1 · the one-window merge (72b52fb1) waits for the tag
 - [ ] 21.12. Installer manages resources · Icons, themes, fonts and models are managed by the installer, not by a program of their own
 - [ ] 21.12. Installer offers empty for new users until first-start reading · covered by the first-start reading step in the starter list; the source refresh is a settings-driven step
 - [ ] 21.12. Installer on Windows and Apple, mobile prepared · The same for Windows and Apple; iOS and Android at least prepared
 - [ ] 21.12. Installer one-window view menu entries locked "coming soon" · the installer one-window description gets view-menu entries that are locked as "coming soon", so only the page list on the left works
 - [ ] 21.12. Installer packaging and bundle catalog rows · description with the reference field, rpm packaging, bundle rows kind fill, start command
-- [ ] 21.12. Installer program repo does not exist; name decision: user named fs-installer, but the name fs-packages is still given to the program by retired-names · level 3 must give one word (decision needed)
-- [ ] 21.12. Installer publish runs name the installer until the repository line lands · Publish runs must name fs-installer until the repository line for it lands
-- [ ] 21.12. Installer release r6 · the installer release r6 was queued (started)
 - [ ] 21.12. Installer replaces the old fs-packages program · A new package may replace the old fs-packages at once (replaces, covering every released legacy version); the release notes say plainly that it removes the old one and what does not work yet
-- [ ] 21.12. Installer round 2 running · Linux and Windows installer packages in round 2 (started)
 - [ ] 21.12. Installer rows L-1, L-3, L-5, L-8 and the OS rpm package · open items of the installer lane
 - [ ] 21.12. Installer simple frontend has a dead-end empty page · Needs a command for its empty page
 - [ ] 21.12. Installer step I-4 Windows read and I-5b Windows installer: no Windows object or repo
 - [ ] 21.12. Installer step I-6a program description and I-6b package plus catalog entry plus review; the catalog lists only fs-packages
 - [ ] 21.12. Installer UI defects from the window run are carded but not fixed
-- [ ] 21.12. Installer version 0.0.3 not tested in a real window · version 0.0.3 has no tests and was not drawn in a real window; a risk that the empty-state button is hidden if the page does not name the refresh command for the source
-- [ ] 21.12. Installer version tag and Windows runs · after landing, a version tag on main is needed to build the RPM and MSI; the Windows runs wait for the Windows host and the module MSIs; the packages MSI adapter is still open (22.12.: 0.0.5 prepared on unreviewed/installer-005, tag after review)
-- [ ] 21.12. Installer window cannot install yet · the window shows real catalog data but cannot install; it blocks the installer acceptance
 - [ ] 21.12. Installer Windows channel · No MSI channel exists for Windows yet; the Windows host work is open
 - [ ] 21.12. Menu "Update" source click may open an empty dialog · the menu line for updating a source may open a dialog with an empty optional id instead of running at once; a card for the forms repo is needed if so
 - [ ] 21.12. Offers, installed and sources as views of one program in one window · User decision 16.12, no frontend flag; programs with several frontends let the settings choose (started)
@@ -101,3 +92,4 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. New installer program as pure description; code moves from fs-packages into module and library · Program name fs-installer; forms I-F1 to I-F4 in fs-forms commit 18c182db; code of 34,567 lines moves; the new package replaces fs-packages; the old installer works until then (started)
 - [ ] 21.12. (C6, forms) the offer detail of a NOT installed program (Data, fs-data) shows the row "Paket fs-data" and NO action under it (an installed one, fs-installer, shows "Öffnen"); with the pinned footer of unreviewed/detail-pane-pinned-actions check that the install of an absent package is drawn; if the description must bind it, send me the word (c7)
 - [ ] 24.12. The Installed page (source 3, module packages) is not re-read after `source.refresh` (source 5, module catalog) is accepted: the log shows re-reads of catalog sources 1, 5 and 7 only, and switching to Installed does not read again, so a profile that just read its offers keeps showing "Nothing installed yet" until the installer is restarted (proof: clean container, packages 0.6.1 + host 0.5.1, pictures `.scratch/c3/shots6/`, 24.12.2026). Packages rows depend on the offers, so the window host must re-read the sources that depend on a module after an accepted command (or the packages module must push a change); this is the window host's (fs-forms-run) and the object host's interface, nothing to fix in this layout
+- [ ] 24.12. Removed in this pass as done (evidence: tags v0.0.4 to v0.0.6 exist, the repo fs-installer exists, install seen up to the password question in 0.0.4): the cards on gate T2, the one-window tag, the missing repo, publish-run naming, release r6, round 2 running, the untested 0.0.3, the version tag and the "window cannot install yet". Open and kept: state refresh after install and after Read offers, the installed-state column, the real polkit dialog (honest line, container proof in .scratch/c3/proof/PROOF.md), Open with log.
