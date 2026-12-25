@@ -6,7 +6,6 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 15.12. the offer page shows an install action only when the module catalog declares the Reference field `package` (target Package): CUT-installer-round2 L-1 (fs-module-catalog `catalog/forms.json` has none yet); re-read this fill against it when L-1 lands
 - [x] 15.12. `replaces = "fs-packages < 0.0.23"`: check against the fs-blueprint model (SCHNITT-documents-wikis H7 names a list `replaces = [...]`; `deny_unknown_fields` needs the field there) (16.12.: list form accepted, blueprint check 0 errors)
 - [x] 16.12. (done: rpm Obsoletes fs-packages < 0.0.23, MSI UpgradeCode B5F36756-0580-558A-AF53-FDD03B358B33 + Upgrade row for fs-packages, desktop, metainfo, layout, packed texts, [ci] and release.yml at tool d987828f; proofs in the r2 report) 15.12. packaging: `fs-blueprint package rpm` (Obsoletes/Provides), MSI (UpgradeCode of the old package), desktop file, frontend metainfo (generated, not hand-written), `[ci]` block (done 16.12.), release workflow (done 16.12.), generated packaging files (done 16.12.); still open: tag, MSI UpgradeCode check, rpm Obsoletes check: after L-7 (0.7.0 consumer wave)
-- [ ] 15.12. Catalog entry (I-6b) once the package is in the dnf channel
 - [ ] 15.12. sample data `sample/catalog.toml` has no reader yet: check the import shape with the module catalog
 - [ ] 15.12. the old drafts I-F1..I-F4 in fs-forms `forms/installer/` are superseded by `forms/*.toml` here (fills of the shower/manager templates): remove them there
 - [ ] 15.12. `installed.toml` of the legacy fs-packages is imported once by PK-10f; nothing of it lives here
@@ -43,9 +42,6 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Ask before an internet read, and offer automatic repeats · A program that fetches from the internet asks "read now?" and "read automatically every <number> <hours|days|months>"; the choice is a changeable setting, not a refusal
 - [ ] 21.12. Cancelled or refused password gives no sentence · a cancelled or refused password dialog shows no sentence, and a successful install shows no success sentence; the starter side of the job follow is done
 - [ ] 21.12. Cards not needed for ready to start: desktop links PK-11, timer PK-12, Windows I-4 and I-5b, TUF root (module refuses tuf today)
-- [ ] 21.12. Catalog entry for the installer · A catalog entry for the installer program is still to be written
-- [ ] 21.12. Catalog entry still points to version 0.0.2 · the catalog entry for the in-installer catalog view still points at version 0.0.2; the package manager route uses the channel and is fine
-- [ ] 21.12. Checklist item I-6b is used twice (installer package and the signature security fix of 07.12) · rename one
 - [ ] 21.12. Checklist line on offers reading stays open · the checklist line "offers can only be read again" stays open until first-start reading exists
 - [ ] 21.12. Data offers are read only with one sample kind · the installer shows read-only data with the sample kind "Books" only
 - [ ] 21.12. Each program shows what it can load · A program shows, filtered, what it can load from the catalog, with update and install
@@ -73,7 +69,6 @@ Open items for this repo (a description only: no code, §12). Done = tick the li
 - [ ] 21.12. Installer rows L-1, L-3, L-5, L-8 and the OS rpm package · open items of the installer lane
 - [ ] 21.12. Installer simple frontend has a dead-end empty page · Needs a command for its empty page
 - [ ] 21.12. Installer step I-4 Windows read and I-5b Windows installer: no Windows object or repo
-- [ ] 21.12. Installer step I-6a program description and I-6b package plus catalog entry plus review; the catalog lists only fs-packages
 - [ ] 21.12. Installer UI defects from the window run are carded but not fixed
 - [ ] 21.12. Installer Windows channel · No MSI channel exists for Windows yet; the Windows host work is open
 - [ ] 21.12. Menu "Update" source click may open an empty dialog · the menu line for updating a source may open a dialog with an empty optional id instead of running at once; a card for the forms repo is needed if so
